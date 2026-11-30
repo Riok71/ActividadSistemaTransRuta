@@ -21,7 +21,7 @@
         </ul>
     @endif
 
-    <form action="{{ route('devia.destinos.store') }}" method="POST">
+    <form action="{{ route('devia_toconas.destinos.guardar') }}" method="POST">
         @csrf
 
         <label for="ciudad">Ciudad:</label>

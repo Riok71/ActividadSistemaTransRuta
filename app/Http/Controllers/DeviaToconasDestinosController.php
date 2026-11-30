@@ -7,12 +7,12 @@ use App\Models\Destino;
 
 class DeviaToconasDestinosController extends Controller
 {
-    public function create()
+    public function DeviaToconasCrearDestino()
     {
-        return view('devia_toconas.destinos.create');
+        return view('devia_toconas.destinos.DeviaToconasCrear');
     }
 
-    public function store(Request $request)
+    public function DeviaToconasGuardarDestino(Request $request)
     {
         $request->validate([
             'ciudad' => 'required|string|max:255',
@@ -25,7 +25,7 @@ class DeviaToconasDestinosController extends Controller
         ]);
 
         return redirect()
-            ->route('devia.destinos.create')
+            ->route('devia_toconas.destinos.crear')
             ->with('success', 'Destino registrado correctamente.');
     }
 }

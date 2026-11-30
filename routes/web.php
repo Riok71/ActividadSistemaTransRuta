@@ -7,8 +7,8 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/destinos/crear', [DeviaToconasDestinosController::class, 'create'])
-    ->name('devia.destinos.create');
+Route::get('/devia_toconas/destinos/crear', [DeviaToconasDestinosController::class, 'DeviaToconasCrearDestino'])
+    ->name('devia_toconas.destinos.crear');
 
-Route::post('/destinos', [DeviaToconasDestinosController::class, 'store'])
-    ->name('devia.destinos.store');
+Route::post('/devia_toconas/destinos/guardar', [DeviaToconasDestinosController::class, 'DeviaToconasGuardarDestino'])
+    ->name('devia_toconas.destinos.guardar');
